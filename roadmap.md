@@ -17,6 +17,6 @@
 - [x] Add remaining archive photos to Quarto de Crianças, excluding IMG_20261105_153207.
 - [x] Verify gallery photos and enlarged navigation on desktop and mobile.
 ## Retoques do portfólio (2026-12-07)
-- [x] Teste em 3 fotos (mesa, trampolim, ar condicionado) — à espera de aprovação
-- [ ] Restantes: 1 (kidsRoom7), 3 (kids140306), 6, 8, 9 (lareira: interior + TV), 10, 11, 12
-- [ ] Trocar fotos no portfólio
+- [x] Teste em 3 fotos aprovado
+- [x] Restantes: 1 (kidsRoom7), 3 (kids140306), 6, 8, 9 (lareira: interior + TV), 10, 11, 12
+- [x] Trocar fotos no portfólio
