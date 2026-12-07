@@ -3,20 +3,17 @@
 ## Objetivo
 Limpar pequenas distrações em fotografias específicas, mantendo o espaço, o mobiliário e as cores reais. Cada retoque é feito com IA apenas na zona marcada, e o resto da fotografia fica igual.
 
-## Retoques recomendados
+## Retoques escolhidos (1, 2, 3, 6, 8, 9, 10, 11, 12)
 
 ### Quartos de Crianças
 1. **Sala de brincar, mesa com desenhos (kidsRoom5, kidsRoom7):** remover as marcas de tinta e manchas no tampo da mesa e alinhar os papéis soltos.
 2. **Trampolim (kids153103):** endireitar a capa vermelha e uniformizar a lona para o trampolim parecer arrumado. Remover os arcos pendurados na parede, se a Joana concordar.
 3. **Quarto com beliche (kids140216, kids140306):** remover o ar condicionado da parede, como no exemplo do ChatGPT, e a caixa de cabos junto ao rodapé.
-4. **Cantinho de leitura (kidsRoom2, kidsRoom4):** endireitar as almofadas e os peluches amontoados no chão.
-5. **Sala de brincar comprida (kidsRoom6, kids153115):** remover as roupas penduradas à direita e os objetos soltos no chão.
 6. **Quarto da bicama (kidsRoom3, kidsRoom1):** alisar a colcha amarrotada.
 
 ### Casa de Família
-7. **Sala com cão (familyHome9):** manter o cão, porque dá vida à fotografia. Apenas limpar o tapete.
 8. **Sala de jantar com vidro (familyHome7, familyHome4):** reduzir os reflexos fortes no tampo de vidro.
-9. **Lareira (familyHome5):** remover a televisão cortada no canto superior e o tapete cortado em baixo, ou recortar a imagem.
+9. **Lareira (familyHome5):** retirar o que está dentro da lareira e remover a televisão.
 
 ### Apartamento em Lisboa e Frente Rio
 10. **Lisboa (lisbonApt6):** recortar o sofá desfocado em primeiro plano.
