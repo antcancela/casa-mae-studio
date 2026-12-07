@@ -11,44 +11,44 @@ import { PageHero } from '@/components/PageHero';
 import { motion, AnimatePresence } from 'framer-motion';
 
 // Import gallery images
-import kidsRoom1 from '@/assets/gallery/kids-room-1.jpg';
-import kidsRoom2 from '@/assets/gallery/kids-room-2.jpg';
-import kidsRoom3 from '@/assets/gallery/kids-room-3.jpg';
-import kidsRoom4 from '@/assets/gallery/kids-room-4.jpg';
-import kidsRoom5 from '@/assets/gallery/kids-room-5.jpg';
-import kidsRoom6 from '@/assets/gallery/kids-room-6.jpg';
-import kidsRoom7 from '@/assets/gallery/kids-room-7.jpg';
-import familyHome3 from '@/assets/gallery/family-home-3.jpg';
-import familyHome4 from '@/assets/gallery/family-home-4.jpeg';
-import familyHome5 from '@/assets/gallery/family-home-5.jpg';
-import familyHome7 from '@/assets/gallery/family-home-7.jpg';
-import familyHome8 from '@/assets/gallery/family-home-8.jpg';
-import familyHome9 from '@/assets/gallery/family-home-9.jpg';
-import familyHome10 from '@/assets/gallery/family-home-10.jpg';
-import familyHome11 from '@/assets/gallery/family-home-11.jpg';
-import lisbonApt1 from '@/assets/gallery/lisbon-apt-1.jpg';
-import lisbonApt2 from '@/assets/gallery/lisbon-apt-2.jpg';
-import lisbonApt3 from '@/assets/gallery/lisbon-apt-3.jpg';
-import lisbonApt4 from '@/assets/gallery/lisbon-apt-4.jpg';
-import lisbonApt5 from '@/assets/gallery/lisbon-apt-5.jpg';
-import lisbonApt6 from '@/assets/gallery/lisbon-apt-6.jpg';
-import riverApt1 from '@/assets/gallery/river-apt-1.jpg';
-import riverApt2 from '@/assets/gallery/river-apt-2.jpg';
-import riverApt3 from '@/assets/gallery/river-apt-3.jpg';
-import riverApt4 from '@/assets/gallery/river-apt-4.jpg';
-import riverApt5 from '@/assets/gallery/river-apt-5.jpg';
-import familyWhatsApp from '@/assets/gallery/additions/family-whatsapp-20240417.jpg.asset.json';
-import family1161 from '@/assets/gallery/additions/img_1161.jpg.asset.json';
-import family1165 from '@/assets/gallery/additions/img_1165.jpg.asset.json';
-import river6828 from '@/assets/gallery/additions/img_6828.jpg.asset.json';
-import river6837 from '@/assets/gallery/additions/img_6837.jpg.asset.json';
-import kids140141 from '@/assets/gallery/additions/img_20250703_140141.jpg.asset.json';
-import kids140216 from '@/assets/gallery/additions/img_20250703_140216.jpg.asset.json';
-import kids140306 from '@/assets/gallery/additions/img_20250703_140306_edit_22589737080496.jpg.asset.json';
-import kids140341 from '@/assets/gallery/additions/img_20250703_140341.jpg.asset.json';
-import kids153718 from '@/assets/gallery/additions/img_20260807_153718_edit_366031121847452.jpg.asset.json';
-import kids153103 from '@/assets/gallery/additions/img_20261105_153103.jpg.asset.json';
-import kids153115 from '@/assets/gallery/additions/img_20261105_153115.jpg.asset.json';
+import kidsRoom1 from '@/assets/gallery/treated/kids-room-1.jpg.asset.json';
+import kidsRoom2 from '@/assets/gallery/treated/kids-room-2.jpg.asset.json';
+import kidsRoom3 from '@/assets/gallery/treated/kids-room-3.jpg.asset.json';
+import kidsRoom4 from '@/assets/gallery/treated/kids-room-4.jpg.asset.json';
+import kidsRoom5 from '@/assets/gallery/treated/kids-room-5.jpg.asset.json';
+import kidsRoom6 from '@/assets/gallery/treated/kids-room-6.jpg.asset.json';
+import kidsRoom7 from '@/assets/gallery/treated/kids-room-7.jpg.asset.json';
+import familyHome3 from '@/assets/gallery/treated/family-home-3.jpg.asset.json';
+import familyHome4 from '@/assets/gallery/treated/family-home-4.jpg.asset.json';
+import familyHome5 from '@/assets/gallery/treated/family-home-5.jpg.asset.json';
+import familyHome7 from '@/assets/gallery/treated/family-home-7.jpg.asset.json';
+import familyHome8 from '@/assets/gallery/treated/family-home-8.jpg.asset.json';
+import familyHome9 from '@/assets/gallery/treated/family-home-9.jpg.asset.json';
+import familyHome10 from '@/assets/gallery/treated/family-home-10.jpg.asset.json';
+import familyHome11 from '@/assets/gallery/treated/family-home-11.jpg.asset.json';
+import lisbonApt1 from '@/assets/gallery/treated/lisbon-apt-1.jpg.asset.json';
+import lisbonApt2 from '@/assets/gallery/treated/lisbon-apt-2.jpg.asset.json';
+import lisbonApt3 from '@/assets/gallery/treated/lisbon-apt-3.jpg.asset.json';
+import lisbonApt4 from '@/assets/gallery/treated/lisbon-apt-4.jpg.asset.json';
+import lisbonApt5 from '@/assets/gallery/treated/lisbon-apt-5.jpg.asset.json';
+import lisbonApt6 from '@/assets/gallery/treated/lisbon-apt-6.jpg.asset.json';
+import riverApt1 from '@/assets/gallery/treated/river-apt-1.jpg.asset.json';
+import riverApt2 from '@/assets/gallery/treated/river-apt-2.jpg.asset.json';
+import riverApt3 from '@/assets/gallery/treated/river-apt-3.jpg.asset.json';
+import riverApt4 from '@/assets/gallery/treated/river-apt-4.jpg.asset.json';
+import riverApt5 from '@/assets/gallery/treated/river-apt-5.jpg.asset.json';
+import familyWhatsApp from '@/assets/gallery/treated/family-whatsapp-20240417.jpg.asset.json';
+import family1161 from '@/assets/gallery/treated/img_1161.jpg.asset.json';
+import family1165 from '@/assets/gallery/treated/img_1165.jpg.asset.json';
+import river6828 from '@/assets/gallery/treated/img_6828.jpg.asset.json';
+import river6837 from '@/assets/gallery/treated/img_6837.jpg.asset.json';
+import kids140141 from '@/assets/gallery/treated/img_20250703_140141.jpg.asset.json';
+import kids140216 from '@/assets/gallery/treated/img_20250703_140216.jpg.asset.json';
+import kids140306 from '@/assets/gallery/treated/img_20250703_140306_edit_22589737080496.jpg.asset.json';
+import kids140341 from '@/assets/gallery/treated/img_20250703_140341.jpg.asset.json';
+import kids153718 from '@/assets/gallery/treated/img_20260807_153718_edit_366031121847452.jpg.asset.json';
+import kids153103 from '@/assets/gallery/treated/img_20261105_153103.jpg.asset.json';
+import kids153115 from '@/assets/gallery/treated/img_20261105_153115.jpg.asset.json';
 
 const galleries = {
   kidsRooms: [
@@ -57,44 +57,44 @@ const galleries = {
     { src: kids140306.url, caption: "Kids' Room Design 11" },
     { src: kids140341.url, caption: "Kids' Room Design 12" },
     { src: kids153718.url, caption: "Kids' Room Design 13" },
-    { src: kidsRoom1, caption: "Kids' Room Design 1" },
-    { src: kidsRoom2, caption: "Kids' Room Design 2" },
-    { src: kidsRoom3, caption: "Kids' Room Design 3" },
-    { src: kidsRoom4, caption: "Kids' Room Design 4" },
-    { src: kidsRoom5, caption: "Kids' Room Design 5" },
-    { src: kidsRoom6, caption: "Kids' Room Design 6" },
-    { src: kidsRoom7, caption: "Kids' Room Design 7" },
+    { src: kidsRoom1.url, caption: "Kids' Room Design 1" },
+    { src: kidsRoom2.url, caption: "Kids' Room Design 2" },
+    { src: kidsRoom3.url, caption: "Kids' Room Design 3" },
+    { src: kidsRoom4.url, caption: "Kids' Room Design 4" },
+    { src: kidsRoom5.url, caption: "Kids' Room Design 5" },
+    { src: kidsRoom6.url, caption: "Kids' Room Design 6" },
+    { src: kidsRoom7.url, caption: "Kids' Room Design 7" },
     { src: kids153103.url, caption: "Kids' Room Design 14" },
     { src: kids153115.url, caption: "Kids' Room Design 15" },
   ],
   familyHome: [
     { src: family1161.url, caption: 'Family Home Interior 13' },
     { src: family1165.url, caption: 'Family Home Interior 14' },
-    { src: familyHome11, caption: 'Family Home Interior 11' },
-    { src: familyHome3, caption: 'Family Home Interior 3' },
-    { src: familyHome4, caption: 'Family Home Interior 4' },
-    { src: familyHome5, caption: 'Family Home Interior 5' },
-    { src: familyHome7, caption: 'Family Home Interior 7' },
-    { src: familyHome8, caption: 'Family Home Interior 8' },
-    { src: familyHome9, caption: 'Family Home Interior 9' },
-    { src: familyHome10, caption: 'Family Home Interior 10' },
+    { src: familyHome11.url, caption: 'Family Home Interior 11' },
+    { src: familyHome3.url, caption: 'Family Home Interior 3' },
+    { src: familyHome4.url, caption: 'Family Home Interior 4' },
+    { src: familyHome5.url, caption: 'Family Home Interior 5' },
+    { src: familyHome7.url, caption: 'Family Home Interior 7' },
+    { src: familyHome8.url, caption: 'Family Home Interior 8' },
+    { src: familyHome9.url, caption: 'Family Home Interior 9' },
+    { src: familyHome10.url, caption: 'Family Home Interior 10' },
     { src: familyWhatsApp.url, caption: 'Family Home Interior 12' },
   ],
   lisbon: [
-    { src: lisbonApt1, caption: 'Lisbon Apartment 1' },
-    { src: lisbonApt2, caption: 'Lisbon Apartment 2' },
-    { src: lisbonApt3, caption: 'Lisbon Apartment 3' },
-    { src: lisbonApt4, caption: 'Lisbon Apartment 4' },
-    { src: lisbonApt5, caption: 'Lisbon Apartment 5' },
-    { src: lisbonApt6, caption: 'Lisbon Apartment 6' },
+    { src: lisbonApt1.url, caption: 'Lisbon Apartment 1' },
+    { src: lisbonApt2.url, caption: 'Lisbon Apartment 2' },
+    { src: lisbonApt3.url, caption: 'Lisbon Apartment 3' },
+    { src: lisbonApt4.url, caption: 'Lisbon Apartment 4' },
+    { src: lisbonApt5.url, caption: 'Lisbon Apartment 5' },
+    { src: lisbonApt6.url, caption: 'Lisbon Apartment 6' },
   ],
   river: [
     { src: river6828.url, caption: 'River Apartment 6' },
-    { src: riverApt1, caption: 'River Apartment 1' },
-    { src: riverApt2, caption: 'River Apartment 2' },
-    { src: riverApt3, caption: 'River Apartment 3' },
-    { src: riverApt4, caption: 'River Apartment 4' },
-    { src: riverApt5, caption: 'River Apartment 5' },
+    { src: riverApt1.url, caption: 'River Apartment 1' },
+    { src: riverApt2.url, caption: 'River Apartment 2' },
+    { src: riverApt3.url, caption: 'River Apartment 3' },
+    { src: riverApt4.url, caption: 'River Apartment 4' },
+    { src: riverApt5.url, caption: 'River Apartment 5' },
     { src: river6837.url, caption: 'River Apartment 7' },
   ],
 };
